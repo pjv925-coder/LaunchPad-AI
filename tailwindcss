@@ -1,0 +1,3 @@
+npx create-next-app@latest . --ts
+npm install tailwindcss @headlessui/react @heroicons/react react-query react-hook-form axios dayjs openai
+npx tailwindcss init -p
